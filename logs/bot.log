@@ -1,0 +1,786 @@
+2026-04-18 20:00:58.026 | INFO     | __main__:main:47 - Initialising database...
+2026-04-18 20:00:58.090 | INFO     | __main__:main:49 - Database ready: sqlite:///./data/bot.db
+2026-04-18 20:00:58.090 | INFO     | __main__:main:52 - Building Telegram application...
+2026-04-18 20:00:58.118 | INFO     | __main__:main:56 - Starting scheduler...
+2026-04-18 20:00:58.129 | INFO     | app.utils.scheduler:start_scheduler:176 - Scheduler started: price=60min, reminders=1min, digest=hourly, report=mon@9h
+2026-04-18 20:00:58.129 | INFO     | __main__:main:60 - =======================================================
+2026-04-18 20:00:58.129 | INFO     | __main__:main:61 -   🤖  AssistBot is LIVE!
+2026-04-18 20:00:58.130 | INFO     | __main__:main:62 - =======================================================
+2026-04-18 20:00:58.130 | INFO     | __main__:main:63 -   Model   : meta-llama/llama-4-scout-17b-16e-instruct
+2026-04-18 20:00:58.130 | INFO     | __main__:main:64 -   DB      : sqlite:///./data/bot.db
+2026-04-18 20:00:58.130 | INFO     | __main__:main:65 -   Alerts  : every 60 min
+2026-04-18 20:00:58.131 | INFO     | __main__:main:66 -   Reports : monday @ 9:00
+2026-04-18 20:00:58.131 | INFO     | __main__:main:67 - =======================================================
+2026-04-18 20:00:58.131 | INFO     | __main__:main:68 -   Open Telegram and send /start  ✅
+2026-04-18 20:00:58.132 | INFO     | __main__:main:69 - =======================================================
+2026-04-18 20:01:21.468 | INFO     | app.services.expense_service:get_or_create_user:18 - Created new user: 1313504373
+2026-04-18 20:01:22.075 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=view_reminders entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': False}
+2026-04-18 20:02:00.376 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_reminder entities={'reminder_text': 'check mail', 'target_time': 'today at 8:10pm'}
+2026-04-18 20:02:18.393 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_news_digest entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': False}
+2026-04-18 20:03:13.209 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_news_digest entities={'news_topics': ['AI', 'tech', 'crypto', 'finance', 'market', 'politics', 'business', 'startup'], 'digest_hour': None}
+2026-04-18 20:03:58.320 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_news_digest entities={'news_topics': ['AI', 'tech', 'crypto', 'finance', 'market', 'politics', 'business', 'startup'], 'digest_hour': 11}
+2026-04-18 20:04:44.241 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=general_chat entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': None, 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': 'data drift', 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': None, 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None}
+2026-04-18 20:05:17.928 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_news_digest entities={'news_topics': ['AI', 'tech', 'crypto', 'finance', 'market', 'politics', 'business', 'startup'], 'digest_hour': 11}
+2026-04-18 20:06:28.902 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=general_chat entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': None, 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': 'automate data drift', 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': None, 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None}
+2026-04-18 20:07:18.685 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=split_expense entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': None, 'category': None, 'description': 'bill', 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None}
+2026-04-18 20:07:38.761 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': None, 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': False}
+2026-04-18 20:07:55.270 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': False, 'amount': 5000, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': 12, 'years': 10, 'lumpsum': False}
+2026-04-18 20:08:58.738 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': False, 'amount': 5000, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': 12.0, 'years': 10, 'lumpsum': False}
+2026-04-18 20:09:36.401 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': False, 'amount': 5000, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 0, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': 12.0, 'years': 10, 'lumpsum': False}
+2026-04-18 20:09:51.846 | INFO     | __main__:main:88 - Bot stopped. Bye!
+2026-04-18 20:21:02.580 | INFO     | __main__:main:47 - Initialising database...
+2026-04-18 20:21:02.609 | INFO     | __main__:main:49 - Database ready: sqlite:///./data/bot.db
+2026-04-18 20:21:02.610 | INFO     | __main__:main:52 - Building Telegram application...
+2026-04-18 20:21:02.668 | INFO     | __main__:main:56 - Starting scheduler...
+2026-04-18 20:21:02.674 | INFO     | app.utils.scheduler:start_scheduler:176 - Scheduler started: price=60min, reminders=1min, digest=hourly, report=mon@9h
+2026-04-18 20:21:02.674 | INFO     | __main__:main:60 - =======================================================
+2026-04-18 20:21:02.674 | INFO     | __main__:main:61 -   🤖  AssistBot is LIVE!
+2026-04-18 20:21:02.676 | INFO     | __main__:main:62 - =======================================================
+2026-04-18 20:21:02.677 | INFO     | __main__:main:63 -   Model   : meta-llama/llama-4-scout-17b-16e-instruct
+2026-04-18 20:21:02.677 | INFO     | __main__:main:64 -   DB      : sqlite:///./data/bot.db
+2026-04-18 20:21:02.677 | INFO     | __main__:main:65 -   Alerts  : every 60 min
+2026-04-18 20:21:02.678 | INFO     | __main__:main:66 -   Reports : monday @ 9:00
+2026-04-18 20:21:02.678 | INFO     | __main__:main:67 - =======================================================
+2026-04-18 20:21:02.678 | INFO     | __main__:main:68 -   Open Telegram and send /start  ✅
+2026-04-18 20:21:02.679 | INFO     | __main__:main:69 - =======================================================
+2026-04-18 20:21:34.319 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_reminder entities={'reminder_text': 'check mail', 'digest_hour': 20, 'minutes': 25}
+2026-04-18 20:29:19.005 | INFO     | app.services.message_processor:process_message:60 - [1313504373] intent=set_reminder entities={'reminder_text': 'check mail', 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'news_topics': [], 'digest_hour': None}
+2026-04-18 20:30:04.282 | INFO     | __main__:main:88 - Bot stopped. Bye!
+2026-04-18 23:38:41.478 | INFO     | __main__:main:47 - Initialising database...
+2026-04-18 23:38:41.520 | INFO     | __main__:main:49 - Database ready: sqlite:///./data/bot.db
+2026-04-18 23:38:41.520 | INFO     | __main__:main:52 - Building Telegram application...
+2026-04-18 23:38:41.565 | INFO     | __main__:main:56 - Starting scheduler...
+2026-04-18 23:38:41.571 | INFO     | app.utils.scheduler:start_scheduler:210 - Scheduler started:
+  Price alerts : every 60 min
+  Reminders    : every 60 sec (UTC comparison)
+  News digest  : every 1 min (fires at digest_hour IST)
+  Weekly report: mon @ 9:00
+2026-04-18 23:38:41.571 | INFO     | __main__:main:60 - =======================================================
+2026-04-18 23:38:41.571 | INFO     | __main__:main:61 -   🤖  AssistBot is LIVE!
+2026-04-18 23:38:41.572 | INFO     | __main__:main:62 - =======================================================
+2026-04-18 23:38:41.572 | INFO     | __main__:main:63 -   Model   : meta-llama/llama-4-scout-17b-16e-instruct
+2026-04-18 23:38:41.573 | INFO     | __main__:main:64 -   DB      : sqlite:///./data/bot.db
+2026-04-18 23:38:41.573 | INFO     | __main__:main:65 -   Alerts  : every 60 min
+2026-04-18 23:38:41.573 | INFO     | __main__:main:66 -   Reports : monday @ 9:00
+2026-04-18 23:38:41.573 | INFO     | __main__:main:67 - =======================================================
+2026-04-18 23:38:41.573 | INFO     | __main__:main:68 -   Open Telegram and send /start  ✅
+2026-04-18 23:38:41.574 | INFO     | __main__:main:69 - =======================================================
+2026-04-18 23:39:11.888 | ERROR    | app.handlers.telegram_handler:_process_and_reply:493 - Handler error: (sqlite3.OperationalError) no such column: users.last_digest_sent
+[SQL: SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_currency, users.monthly_budget AS users_monthly_budget, users.news_topics AS users_news_topics, users.digest_hour AS users_digest_hour, users.digest_enabled AS users_digest_enabled, users.last_digest_sent AS users_last_digest_sent, users.created_at AS users_created_at 
+FROM users 
+WHERE users.platform_id = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('1313504373', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x000001E2E93D79A0>
+    │    └ <sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x000001E2EB146C20>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('1313504373', 1, 0)
+    │      │       └ 'SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_curre...
+    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    └ <sqlite3.Cursor object at 0x000001E2EBACE940>
+
+sqlite3.OperationalError: no such column: users.last_digest_sent
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "C:\Users\pande\Downloads\assistbot_v2\main.py", line 92, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x000001E2EB134280>
+    │       └ <function run at 0x000001E2E7B217E0>
+    └ <module 'asyncio' from 'C:\\Users\\pande\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\__init__.py'>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object main at 0x000001E2EB0D2810>
+           │    └ <function BaseEventLoop.run_until_complete at 0x000001E2E7B231C0>
+           └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 628, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001E2E7BD7EB0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 316, in run_forever
+    super().run_forever()
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 595, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001E2E7B24CA0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1881, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001E2E7A90160>
+    └ <Handle <TaskStepMethWrapper object at 0x000001E2EB127DF0>()>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x000001E2EB127DF0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x000001E2EB127DF0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x000001E2EB127DF0>()>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1248, in _update_fetcher
+    await self.__update_fetcher()
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1244, in __update_fetcher
+    await self.__process_update_wrapper(update)
+          │                             └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1259, in __process_update_wrapper
+    await self._update_processor.process_update(update, self.process_update(update))
+          │    │                                │       │    │              └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    │                                │       │    └ <function Application.process_update at 0x000001E2EA038700>
+          │    │                                │       └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+          │    │                                └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    └ <member '_update_processor' of 'Application' objects>
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_baseupdateprocessor.py", line 153, in process_update
+    await self.do_process_update(update, coroutine)
+          │    │                 │       └ <coroutine object Application.process_update at 0x000001E2EB15DC40>
+          │    │                 └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    └ <function SimpleUpdateProcessor.do_process_update at 0x000001E2EA039750>
+          └ <telegram.ext._baseupdateprocessor.SimpleUpdateProcessor object at 0x000001E2EB19E880>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_baseupdateprocessor.py", line 178, in do_process_update
+    await coroutine
+          └ <coroutine object Application.process_update at 0x000001E2EB15DC40>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1325, in process_update
+    await coroutine
+          └ <coroutine object BaseHandler.handle_update at 0x000001E2EB15DEE0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_handlers\basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+                 │    │        │       └ <telegram.ext._callbackcontext.CallbackContext object at 0x000001E2EB15DE00>
+                 │    │        └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+                 │    └ <member 'callback' of 'BaseHandler' objects>
+                 └ MessageHandler[callback=handle_text]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\handlers\telegram_handler.py", line 343, in handle_text
+    await _process_and_reply(update, text)
+          │                  │       └ 'Remind to check mail at 11:40pm today'
+          │                  └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          └ <function _process_and_reply at 0x000001E2EB12D480>
+
+> File "C:\Users\pande\Downloads\assistbot_v2\app\handlers\telegram_handler.py", line 490, in _process_and_reply
+    result = await process_message(db, platform_id, text, user_name)
+                   │               │   │            │     └ 'Shivanshu'
+                   │               │   │            └ 'Remind to check mail at 11:40pm today'
+                   │               │   └ '1313504373'
+                   │               └ <sqlalchemy.orm.session.Session object at 0x000001E2EB252200>
+                   └ <function process_message at 0x000001E2EBAAD750>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\services\message_processor.py", line 42, in process_message
+    user    = get_or_create_user(db, platform_id, user_name)
+              │                  │   │            └ 'Shivanshu'
+              │                  │   └ '1313504373'
+              │                  └ <sqlalchemy.orm.session.Session object at 0x000001E2EB252200>
+              └ <function get_or_create_user at 0x000001E2EB4F3760>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\services\expense_service.py", line 12, in get_or_create_user
+    user = db.query(User).filter(User.platform_id == platform_id).first()
+           │  │     │            │    │              └ '1313504373'
+           │  │     │            │    └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x000001E2E97C3920>
+           │  │     │            └ <class 'app.models.database.User'>
+           │  │     └ <class 'app.models.database.User'>
+           │  └ <function Session.query at 0x000001E2E97EF490>
+           └ <sqlalchemy.orm.session.Session object at 0x000001E2EB252200>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\query.py", line 2728, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           │    └ <function Query.limit at 0x000001E2E97683A0>
+           └ <sqlalchemy.orm.query.Query object at 0x000001E2EB127E50>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\query.py", line 2827, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+            │                  │    │      │      │    │       └ <function Session.execute at 0x000001E2E97EEDD0>
+            │                  │    │      │      │    └ <sqlalchemy.orm.session.Session object at 0x000001E2EB252200>
+            │                  │    │      │      └ <sqlalchemy.orm.query.Query object at 0x000001E2EB11BC40>
+            │                  │    │      └ ~_T
+            │                  │    └ <class 'sqlalchemy.engine.result.Result'>
+            │                  └ ~_T
+            └ typing.Union
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           │    └ <function Session._execute_internal at 0x000001E2E97EED40>
+           └ <sqlalchemy.orm.session.Session object at 0x000001E2EB252200>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\session.py", line 2236, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                   │      │                 └ <classmethod(<function AbstractORMCompileState.orm_execute_statement at 0x000001E2E9665B40>)>
+                   │      └ <class 'sqlalchemy.orm.context.ORMSelectCompileState'>
+                   └ typing.Any
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\context.py", line 293, in orm_execute_statement
+    result = conn.execute(
+             │    └ <function Connection.execute at 0x000001E2E934FE20>
+             └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1418, in execute
+    return meth(
+           └ <bound method ClauseElement._execute_on_connection of <sqlalchemy.sql.selectable.Select object at 0x000001E2EB250BE0>>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\sql\elements.py", line 515, in _execute_on_connection
+    return connection._execute_clauseelement(
+           │          └ <function Connection._execute_clauseelement at 0x000001E2E9354160>
+           └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1640, in _execute_clauseelement
+    ret = self._execute_context(
+          │    └ <function Connection._execute_context at 0x000001E2E9354310>
+          └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           │    └ <function Connection._exec_single_context at 0x000001E2E93543A0>
+           └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    │    └ <function Connection._handle_dbapi_exception at 0x000001E2E93545E0>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 2353, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+          │                    │              │                 └ OperationalError('no such column: users.last_digest_sent')
+          │                    │              └ (<class 'sqlite3.OperationalError'>, OperationalError('no such column: users.last_digest_sent'), <traceback object at 0x00000...
+          │                    └ <method 'with_traceback' of 'BaseException' objects>
+          └ OperationalError('(sqlite3.OperationalError) no such column: users.last_digest_sent')
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x000001E2E93D79A0>
+    │    └ <sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x000001E2EB146C20>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA92230>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('1313504373', 1, 0)
+    │      │       └ 'SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_curre...
+    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    └ <sqlite3.Cursor object at 0x000001E2EBACE940>
+
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: users.last_digest_sent
+[SQL: SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_currency, users.monthly_budget AS users_monthly_budget, users.news_topics AS users_news_topics, users.digest_hour AS users_digest_hour, users.digest_enabled AS users_digest_enabled, users.last_digest_sent AS users_last_digest_sent, users.created_at AS users_created_at 
+FROM users 
+WHERE users.platform_id = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('1313504373', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-18 23:39:31.300 | ERROR    | app.handlers.telegram_handler:_process_and_reply:493 - Handler error: (sqlite3.OperationalError) no such column: users.last_digest_sent
+[SQL: SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_currency, users.monthly_budget AS users_monthly_budget, users.news_topics AS users_news_topics, users.digest_hour AS users_digest_hour, users.digest_enabled AS users_digest_enabled, users.last_digest_sent AS users_last_digest_sent, users.created_at AS users_created_at 
+FROM users 
+WHERE users.platform_id = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('1313504373', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x000001E2E93D79A0>
+    │    └ <sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x000001E2EB146C20>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('1313504373', 1, 0)
+    │      │       └ 'SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_curre...
+    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    └ <sqlite3.Cursor object at 0x000001E2EBD908C0>
+
+sqlite3.OperationalError: no such column: users.last_digest_sent
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "C:\Users\pande\Downloads\assistbot_v2\main.py", line 92, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x000001E2EB134280>
+    │       └ <function run at 0x000001E2E7B217E0>
+    └ <module 'asyncio' from 'C:\\Users\\pande\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\__init__.py'>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object main at 0x000001E2EB0D2810>
+           │    └ <function BaseEventLoop.run_until_complete at 0x000001E2E7B231C0>
+           └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 628, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001E2E7BD7EB0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 316, in run_forever
+    super().run_forever()
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 595, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001E2E7B24CA0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1881, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001E2E7A90160>
+    └ <Handle <TaskStepMethWrapper object at 0x000001E2EBDB86A0>()>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x000001E2EBDB86A0>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x000001E2EBDB86A0>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x000001E2EBDB86A0>()>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1248, in _update_fetcher
+    await self.__update_fetcher()
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1244, in __update_fetcher
+    await self.__process_update_wrapper(update)
+          │                             └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1259, in __process_update_wrapper
+    await self._update_processor.process_update(update, self.process_update(update))
+          │    │                                │       │    │              └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    │                                │       │    └ <function Application.process_update at 0x000001E2EA038700>
+          │    │                                │       └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+          │    │                                └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    └ <member '_update_processor' of 'Application' objects>
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_baseupdateprocessor.py", line 153, in process_update
+    await self.do_process_update(update, coroutine)
+          │    │                 │       └ <coroutine object Application.process_update at 0x000001E2EBAE8580>
+          │    │                 └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    └ <function SimpleUpdateProcessor.do_process_update at 0x000001E2EA039750>
+          └ <telegram.ext._baseupdateprocessor.SimpleUpdateProcessor object at 0x000001E2EB19E880>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_baseupdateprocessor.py", line 178, in do_process_update
+    await coroutine
+          └ <coroutine object Application.process_update at 0x000001E2EBAE8580>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1325, in process_update
+    await coroutine
+          └ <coroutine object BaseHandler.handle_update at 0x000001E2EBAE8350>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_handlers\basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+                 │    │        │       └ <telegram.ext._callbackcontext.CallbackContext object at 0x000001E2EBAE82E0>
+                 │    │        └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+                 │    └ <member 'callback' of 'BaseHandler' objects>
+                 └ MessageHandler[callback=handle_text]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\handlers\telegram_handler.py", line 343, in handle_text
+    await _process_and_reply(update, text)
+          │                  │       └ 'Monthly SIP: invest ₹5000/month at 12% for 10 years'
+          │                  └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          └ <function _process_and_reply at 0x000001E2EB12D480>
+
+> File "C:\Users\pande\Downloads\assistbot_v2\app\handlers\telegram_handler.py", line 490, in _process_and_reply
+    result = await process_message(db, platform_id, text, user_name)
+                   │               │   │            │     └ 'Shivanshu'
+                   │               │   │            └ 'Monthly SIP: invest ₹5000/month at 12% for 10 years'
+                   │               │   └ '1313504373'
+                   │               └ <sqlalchemy.orm.session.Session object at 0x000001E2EBA92800>
+                   └ <function process_message at 0x000001E2EBAAD750>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\services\message_processor.py", line 42, in process_message
+    user    = get_or_create_user(db, platform_id, user_name)
+              │                  │   │            └ 'Shivanshu'
+              │                  │   └ '1313504373'
+              │                  └ <sqlalchemy.orm.session.Session object at 0x000001E2EBA92800>
+              └ <function get_or_create_user at 0x000001E2EB4F3760>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\services\expense_service.py", line 12, in get_or_create_user
+    user = db.query(User).filter(User.platform_id == platform_id).first()
+           │  │     │            │    │              └ '1313504373'
+           │  │     │            │    └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x000001E2E97C3920>
+           │  │     │            └ <class 'app.models.database.User'>
+           │  │     └ <class 'app.models.database.User'>
+           │  └ <function Session.query at 0x000001E2E97EF490>
+           └ <sqlalchemy.orm.session.Session object at 0x000001E2EBA92800>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\query.py", line 2728, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           │    └ <function Query.limit at 0x000001E2E97683A0>
+           └ <sqlalchemy.orm.query.Query object at 0x000001E2EBDB8BB0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\query.py", line 2827, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+            │                  │    │      │      │    │       └ <function Session.execute at 0x000001E2E97EEDD0>
+            │                  │    │      │      │    └ <sqlalchemy.orm.session.Session object at 0x000001E2EBA92800>
+            │                  │    │      │      └ <sqlalchemy.orm.query.Query object at 0x000001E2EBA79C00>
+            │                  │    │      └ ~_T
+            │                  │    └ <class 'sqlalchemy.engine.result.Result'>
+            │                  └ ~_T
+            └ typing.Union
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           │    └ <function Session._execute_internal at 0x000001E2E97EED40>
+           └ <sqlalchemy.orm.session.Session object at 0x000001E2EBA92800>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\session.py", line 2236, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                   │      │                 └ <classmethod(<function AbstractORMCompileState.orm_execute_statement at 0x000001E2E9665B40>)>
+                   │      └ <class 'sqlalchemy.orm.context.ORMSelectCompileState'>
+                   └ typing.Any
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\context.py", line 293, in orm_execute_statement
+    result = conn.execute(
+             │    └ <function Connection.execute at 0x000001E2E934FE20>
+             └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1418, in execute
+    return meth(
+           └ <bound method ClauseElement._execute_on_connection of <sqlalchemy.sql.selectable.Select object at 0x000001E2EBDB8A00>>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\sql\elements.py", line 515, in _execute_on_connection
+    return connection._execute_clauseelement(
+           │          └ <function Connection._execute_clauseelement at 0x000001E2E9354160>
+           └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1640, in _execute_clauseelement
+    ret = self._execute_context(
+          │    └ <function Connection._execute_context at 0x000001E2E9354310>
+          └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           │    └ <function Connection._exec_single_context at 0x000001E2E93543A0>
+           └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    │    └ <function Connection._handle_dbapi_exception at 0x000001E2E93545E0>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 2353, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+          │                    │              │                 └ OperationalError('no such column: users.last_digest_sent')
+          │                    │              └ (<class 'sqlite3.OperationalError'>, OperationalError('no such column: users.last_digest_sent'), <traceback object at 0x00000...
+          │                    └ <method 'with_traceback' of 'BaseException' objects>
+          └ OperationalError('(sqlite3.OperationalError) no such column: users.last_digest_sent')
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x000001E2E93D79A0>
+    │    └ <sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x000001E2EB146C20>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBDB8DC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('1313504373', 1, 0)
+    │      │       └ 'SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_curre...
+    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    └ <sqlite3.Cursor object at 0x000001E2EBD908C0>
+
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: users.last_digest_sent
+[SQL: SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_currency, users.monthly_budget AS users_monthly_budget, users.news_topics AS users_news_topics, users.digest_hour AS users_digest_hour, users.digest_enabled AS users_digest_enabled, users.last_digest_sent AS users_last_digest_sent, users.created_at AS users_created_at 
+FROM users 
+WHERE users.platform_id = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('1313504373', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-18 23:39:38.093 | ERROR    | app.handlers.telegram_handler:_process_and_reply:493 - Handler error: (sqlite3.OperationalError) no such column: users.last_digest_sent
+[SQL: SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_currency, users.monthly_budget AS users_monthly_budget, users.news_topics AS users_news_topics, users.digest_hour AS users_digest_hour, users.digest_enabled AS users_digest_enabled, users.last_digest_sent AS users_last_digest_sent, users.created_at AS users_created_at 
+FROM users 
+WHERE users.platform_id = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('1313504373', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+Traceback (most recent call last):
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x000001E2E93D79A0>
+    │    └ <sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x000001E2EB146C20>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('1313504373', 1, 0)
+    │      │       └ 'SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_curre...
+    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    └ <sqlite3.Cursor object at 0x000001E2EBACE9C0>
+
+sqlite3.OperationalError: no such column: users.last_digest_sent
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "C:\Users\pande\Downloads\assistbot_v2\main.py", line 92, in <module>
+    asyncio.run(main())
+    │       │   └ <function main at 0x000001E2EB134280>
+    │       └ <function run at 0x000001E2E7B217E0>
+    └ <module 'asyncio' from 'C:\\Users\\pande\\AppData\\Local\\Programs\\Python\\Python310\\lib\\asyncio\\__init__.py'>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+           │    │                  └ <coroutine object main at 0x000001E2EB0D2810>
+           │    └ <function BaseEventLoop.run_until_complete at 0x000001E2E7B231C0>
+           └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 628, in run_until_complete
+    self.run_forever()
+    │    └ <function ProactorEventLoop.run_forever at 0x000001E2E7BD7EB0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py", line 316, in run_forever
+    super().run_forever()
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 595, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x000001E2E7B24CA0>
+    └ <ProactorEventLoop running=True closed=False debug=False>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 1881, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x000001E2E7A90160>
+    └ <Handle <TaskStepMethWrapper object at 0x000001E2EBA79450>()>
+
+  File "C:\Users\pande\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle <TaskStepMethWrapper object at 0x000001E2EBA79450>()>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle <TaskStepMethWrapper object at 0x000001E2EBA79450>()>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle <TaskStepMethWrapper object at 0x000001E2EBA79450>()>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1248, in _update_fetcher
+    await self.__update_fetcher()
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1244, in __update_fetcher
+    await self.__process_update_wrapper(update)
+          │                             └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1259, in __process_update_wrapper
+    await self._update_processor.process_update(update, self.process_update(update))
+          │    │                                │       │    │              └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    │                                │       │    └ <function Application.process_update at 0x000001E2EA038700>
+          │    │                                │       └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+          │    │                                └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    └ <member '_update_processor' of 'Application' objects>
+          └ Application[bot=ExtBot[token=8546247006:AAFV9Q1hkNOH3GFipy9oAGLGLWCwMdOMhtg]]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_baseupdateprocessor.py", line 153, in process_update
+    await self.do_process_update(update, coroutine)
+          │    │                 │       └ <coroutine object Application.process_update at 0x000001E2EBAE85F0>
+          │    │                 └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          │    └ <function SimpleUpdateProcessor.do_process_update at 0x000001E2EA039750>
+          └ <telegram.ext._baseupdateprocessor.SimpleUpdateProcessor object at 0x000001E2EB19E880>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_baseupdateprocessor.py", line 178, in do_process_update
+    await coroutine
+          └ <coroutine object Application.process_update at 0x000001E2EBAE85F0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_application.py", line 1325, in process_update
+    await coroutine
+          └ <coroutine object BaseHandler.handle_update at 0x000001E2EBAE8510>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\telegram\ext\_handlers\basehandler.py", line 157, in handle_update
+    return await self.callback(update, context)
+                 │    │        │       └ <telegram.ext._callbackcontext.CallbackContext object at 0x000001E2EBAE84A0>
+                 │    │        └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+                 │    └ <member 'callback' of 'BaseHandler' objects>
+                 └ MessageHandler[callback=handle_text]
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\handlers\telegram_handler.py", line 343, in handle_text
+    await _process_and_reply(update, text)
+          │                  │       └ 'heyyy'
+          │                  └ Update(message=Message(channel_chat_created=False, chat=Chat(first_name='Shivanshu', id=1313504373, last_name='Pandey', type=...
+          └ <function _process_and_reply at 0x000001E2EB12D480>
+
+> File "C:\Users\pande\Downloads\assistbot_v2\app\handlers\telegram_handler.py", line 490, in _process_and_reply
+    result = await process_message(db, platform_id, text, user_name)
+                   │               │   │            │     └ 'Shivanshu'
+                   │               │   │            └ 'heyyy'
+                   │               │   └ '1313504373'
+                   │               └ <sqlalchemy.orm.session.Session object at 0x000001E2EB253070>
+                   └ <function process_message at 0x000001E2EBAAD750>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\services\message_processor.py", line 42, in process_message
+    user    = get_or_create_user(db, platform_id, user_name)
+              │                  │   │            └ 'Shivanshu'
+              │                  │   └ '1313504373'
+              │                  └ <sqlalchemy.orm.session.Session object at 0x000001E2EB253070>
+              └ <function get_or_create_user at 0x000001E2EB4F3760>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\app\services\expense_service.py", line 12, in get_or_create_user
+    user = db.query(User).filter(User.platform_id == platform_id).first()
+           │  │     │            │    │              └ '1313504373'
+           │  │     │            │    └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x000001E2E97C3920>
+           │  │     │            └ <class 'app.models.database.User'>
+           │  │     └ <class 'app.models.database.User'>
+           │  └ <function Session.query at 0x000001E2E97EF490>
+           └ <sqlalchemy.orm.session.Session object at 0x000001E2EB253070>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\query.py", line 2728, in first
+    return self.limit(1)._iter().first()  # type: ignore
+           │    └ <function Query.limit at 0x000001E2E97683A0>
+           └ <sqlalchemy.orm.query.Query object at 0x000001E2EBA79480>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\query.py", line 2827, in _iter
+    result: Union[ScalarResult[_T], Result[_T]] = self.session.execute(
+            │                  │    │      │      │    │       └ <function Session.execute at 0x000001E2E97EEDD0>
+            │                  │    │      │      │    └ <sqlalchemy.orm.session.Session object at 0x000001E2EB253070>
+            │                  │    │      │      └ <sqlalchemy.orm.query.Query object at 0x000001E2EBA79F30>
+            │                  │    │      └ ~_T
+            │                  │    └ <class 'sqlalchemy.engine.result.Result'>
+            │                  └ ~_T
+            └ typing.Union
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\session.py", line 2351, in execute
+    return self._execute_internal(
+           │    └ <function Session._execute_internal at 0x000001E2E97EED40>
+           └ <sqlalchemy.orm.session.Session object at 0x000001E2EB253070>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\session.py", line 2236, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                   │      │                 └ <classmethod(<function AbstractORMCompileState.orm_execute_statement at 0x000001E2E9665B40>)>
+                   │      └ <class 'sqlalchemy.orm.context.ORMSelectCompileState'>
+                   └ typing.Any
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\orm\context.py", line 293, in orm_execute_statement
+    result = conn.execute(
+             │    └ <function Connection.execute at 0x000001E2E934FE20>
+             └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1418, in execute
+    return meth(
+           └ <bound method ClauseElement._execute_on_connection of <sqlalchemy.sql.selectable.Select object at 0x000001E2EBA79D20>>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\sql\elements.py", line 515, in _execute_on_connection
+    return connection._execute_clauseelement(
+           │          └ <function Connection._execute_clauseelement at 0x000001E2E9354160>
+           └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1640, in _execute_clauseelement
+    ret = self._execute_context(
+          │    └ <function Connection._execute_context at 0x000001E2E9354310>
+          └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           │    └ <function Connection._exec_single_context at 0x000001E2E93543A0>
+           └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    │    └ <function Connection._handle_dbapi_exception at 0x000001E2E93545E0>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 2353, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+          │                    │              │                 └ OperationalError('no such column: users.last_digest_sent')
+          │                    │              └ (<class 'sqlite3.OperationalError'>, OperationalError('no such column: users.last_digest_sent'), <traceback object at 0x00000...
+          │                    └ <method 'with_traceback' of 'BaseException' objects>
+          └ OperationalError('(sqlite3.OperationalError) no such column: users.last_digest_sent')
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x000001E2E93D79A0>
+    │    └ <sqlalchemy.dialects.sqlite.pysqlite.SQLiteDialect_pysqlite object at 0x000001E2EB146C20>
+    └ <sqlalchemy.engine.base.Connection object at 0x000001E2EBA79CC0>
+
+  File "C:\Users\pande\Downloads\assistbot_v2\venv\lib\site-packages\sqlalchemy\engine\default.py", line 924, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('1313504373', 1, 0)
+    │      │       └ 'SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_curre...
+    │      └ <method 'execute' of 'sqlite3.Cursor' objects>
+    └ <sqlite3.Cursor object at 0x000001E2EBACE9C0>
+
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) no such column: users.last_digest_sent
+[SQL: SELECT users.id AS users_id, users.platform_id AS users_platform_id, users.name AS users_name, users.currency AS users_currency, users.monthly_budget AS users_monthly_budget, users.news_topics AS users_news_topics, users.digest_hour AS users_digest_hour, users.digest_enabled AS users_digest_enabled, users.last_digest_sent AS users_last_digest_sent, users.created_at AS users_created_at 
+FROM users 
+WHERE users.platform_id = ?
+ LIMIT ? OFFSET ?]
+[parameters: ('1313504373', 1, 0)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2026-04-18 23:48:43.190 | INFO     | __main__:main:88 - Bot stopped. Bye!
+2026-04-19 09:59:54.311 | INFO     | __main__:main:47 - Initialising database...
+2026-04-19 09:59:54.352 | INFO     | __main__:main:49 - Database ready: sqlite:///./data/bot.db
+2026-04-19 09:59:54.352 | INFO     | __main__:main:52 - Building Telegram application...
+2026-04-19 09:59:54.409 | INFO     | __main__:main:56 - Starting scheduler...
+2026-04-19 09:59:54.419 | INFO     | app.utils.scheduler:start_scheduler:210 - Scheduler started:
+  Price alerts : every 60 min
+  Reminders    : every 60 sec (UTC comparison)
+  News digest  : every 1 min (fires at digest_hour IST)
+  Weekly report: mon @ 9:00
+2026-04-19 09:59:54.420 | INFO     | __main__:main:60 - =======================================================
+2026-04-19 09:59:54.420 | INFO     | __main__:main:61 -   🤖  AssistBot is LIVE!
+2026-04-19 09:59:54.421 | INFO     | __main__:main:62 - =======================================================
+2026-04-19 09:59:54.421 | INFO     | __main__:main:63 -   Model   : meta-llama/llama-4-scout-17b-16e-instruct
+2026-04-19 09:59:54.421 | INFO     | __main__:main:64 -   DB      : sqlite:///./data/bot.db
+2026-04-19 09:59:54.422 | INFO     | __main__:main:65 -   Alerts  : every 60 min
+2026-04-19 09:59:54.422 | INFO     | __main__:main:66 -   Reports : monday @ 9:00
+2026-04-19 09:59:54.423 | INFO     | __main__:main:67 - =======================================================
+2026-04-19 09:59:54.423 | INFO     | __main__:main:68 -   Open Telegram and send /start  ✅
+2026-04-19 09:59:54.423 | INFO     | __main__:main:69 - =======================================================
+2026-04-19 10:00:04.869 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=general_chat entities={'product_name': None, 'target_price': None, 'use_weekly_low': False, 'amount': None, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': False}
+2026-04-19 10:00:26.766 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=set_reminder entities={'reminder_text': 'check mail', 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None, 'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': None, 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': None, 'from_currency': None, 'to_currency': None, 'news_topics': [], 'digest_hour': None}
+2026-04-19 10:00:37.643 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': False, 'amount': 5000, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': 12, 'years': 10, 'lumpsum': False}
+2026-04-19 10:00:55.022 | INFO     | app.utils.scheduler:check_reminders:81 - Reminder fired for 1313504373: check mail
+2026-04-19 10:00:55.354 | INFO     | app.utils.scheduler:check_reminders:81 - Reminder fired for 1313504373: check mail
+2026-04-19 10:04:26.035 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': 5000, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': 12.0, 'years': 10, 'lumpsum': False, 'inflation_adjustment': 1161696}
+2026-04-19 10:05:55.092 | INFO     | app.utils.scheduler:check_reminders:81 - Reminder fired for 1313504373: check mail
+2026-04-19 10:07:49.321 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=general_chat entities={'product_name': None, 'target_price': None, 'use_weekly_low': False, 'amount': None, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': 'what is data drift', 'days': 7, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': False}
+2026-04-19 10:07:57.326 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=sip_calculator entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': 5000, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': 12.0, 'years': 10, 'lumpsum': False}
+2026-04-19 10:08:30.307 | INFO     | app.services.message_processor:process_message:56 - [1313504373] intent=investment_guide entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': 'INR', 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': 'how to avoid data drift', 'days': None, 'show_chart': False, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': [], 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None}
+2026-04-19 10:13:21.279 | INFO     | __main__:main:88 - Bot stopped. Bye!
+2026-04-19 10:13:28.448 | INFO     | __main__:main:47 - Initialising database...
+2026-04-19 10:13:28.478 | INFO     | __main__:main:49 - Database ready: sqlite:///./data/bot.db
+2026-04-19 10:13:28.478 | INFO     | __main__:main:52 - Building Telegram application...
+2026-04-19 10:13:28.505 | INFO     | __main__:main:56 - Starting scheduler...
+2026-04-19 10:13:28.511 | INFO     | app.utils.scheduler:start_scheduler:210 - Scheduler started:
+  Price alerts : every 60 min
+  Reminders    : every 60 sec (UTC comparison)
+  News digest  : every 1 min (fires at digest_hour IST)
+  Weekly report: mon @ 9:00
+2026-04-19 10:13:28.511 | INFO     | __main__:main:60 - =======================================================
+2026-04-19 10:13:28.511 | INFO     | __main__:main:61 -   🤖  AssistBot is LIVE!
+2026-04-19 10:13:28.512 | INFO     | __main__:main:62 - =======================================================
+2026-04-19 10:13:28.512 | INFO     | __main__:main:63 -   Model   : meta-llama/llama-4-scout-17b-16e-instruct
+2026-04-19 10:13:28.512 | INFO     | __main__:main:64 -   DB      : sqlite:///./data/bot.db
+2026-04-19 10:13:28.512 | INFO     | __main__:main:65 -   Alerts  : every 60 min
+2026-04-19 10:13:28.512 | INFO     | __main__:main:66 -   Reports : monday @ 9:00
+2026-04-19 10:13:28.512 | INFO     | __main__:main:67 - =======================================================
+2026-04-19 10:13:28.512 | INFO     | __main__:main:68 -   Open Telegram and send /start  ✅
+2026-04-19 10:13:28.513 | INFO     | __main__:main:69 - =======================================================
+2026-04-19 10:13:41.556 | INFO     | app.services.message_processor:process_message:95 - [1313504373] intent=general_chat entities={}
+2026-04-19 10:14:04.442 | INFO     | app.services.message_processor:process_message:77 - [1313504373] fast-path follow-up detected
+2026-04-19 10:14:16.475 | INFO     | app.services.message_processor:process_message:77 - [1313504373] fast-path follow-up detected
+2026-04-19 10:14:37.614 | INFO     | app.services.message_processor:process_message:77 - [1313504373] fast-path follow-up detected
+2026-04-19 10:14:56.340 | INFO     | app.services.message_processor:process_message:95 - [1313504373] intent=market_news entities={'product_name': None, 'target_price': None, 'use_weekly_low': None, 'amount': None, 'currency': None, 'category': None, 'description': None, 'ticker': None, 'paper_title': None, 'paper_index': None, 'query': None, 'days': None, 'show_chart': None, 'from_currency': None, 'to_currency': None, 'reminder_text': None, 'news_topics': None, 'digest_hour': None, 'num_people': None, 'rate': None, 'years': None, 'lumpsum': None}
+2026-04-19 10:16:51.984 | INFO     | __main__:main:88 - Bot stopped. Bye!
